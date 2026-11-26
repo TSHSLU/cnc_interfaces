@@ -1,0 +1,9 @@
+geometry_msgs/PoseStamped target
+float64 feed            # m/s, 0 = Standard aus config
+bool rapid              # true = G0
+---
+bool success
+string message
+---
+geometry_msgs/PoseStamped current
+float64 distance_remaining
